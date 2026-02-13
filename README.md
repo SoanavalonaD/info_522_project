@@ -36,9 +36,12 @@ Vous aurez besoin du Java Card SDK (ex: 2.2.2 ou 3.0.x).
 ---
 
 ## Scénarios de Test à Vérifier
-1.  **Authentification** : Entrez `1234` -> Accès autorisé. Entrez `9999` -> Accès refusé.
-2.  **Consulter** : Cliquez sur "Consulter Solde" pour voir l'ID étudiant et le montant initial (5000 Ar).
+1.  **Connexion** :
+    - Saisissez un nom d'utilisateur (ex: "Étudiant").
+    - Entrez le PIN `1234` -> Accès au tableau de bord.
+    - Entrez le PIN `9999` -> Message d'erreur.
+2.  **Tableau de Bord** : Cliquez sur "Actualiser" pour voir l'ID et le solde.
 3.  **Débiter** :
-    - Saisissez `500` -> Le solde passe à 4500.
-    - Saisissez `1500` -> Message "Plafond atteint" (le plafond est fixé à 1000).
+    - Saisissez `500` -> Le solde diminue.
+    - Saisissez `1500` -> Message "Plafond atteint".
 4.  **Sécurité** : Tentez de débiter un montant supérieur au solde actuel.
